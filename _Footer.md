@@ -11,4 +11,15 @@
 * Zusätzlich sollen die vorgeschlagenen Frameworks 
 * Die von Bosch bisher verwendeten Frameworks sollen dem Agenten in einem RAG bereitgestellt werden, damit dieser es während der Konversation darauf zugreifen kann
 * Die Frameworks in dem RAG sollen durch Webscraping in interavallen angeglichen oder ergänzt werden, falls die Frameworks aktualisiert werden damit die Informationen in dem RAG aktuell bleiben
-* 
+* Das ganze soll in einem Nutzerfreundlichen UI dargestellt werden, welches anpassbar und skalierbar ist.
+
+
+##Zu verwendenden Frameworks:
+* Google ADK
+* Langchain
+* Ein drittes Framework ist verpflichtend aber frei wählbar
+###Optional
+* CrewAI
+* n8n
+
+
