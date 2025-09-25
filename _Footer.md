@@ -22,4 +22,7 @@
 * CrewAI
 * n8n
 
+#Fragen
+* Wie sieht das mit den Berechtigungen aus? Mit den Users auf bestimmten Daten? Gibt es irgendwelche Einschränkungen welche wir beachten müssen?
+* 
 
