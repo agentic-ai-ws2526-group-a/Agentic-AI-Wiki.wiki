@@ -1,6 +1,4 @@
----
-
-## Rebriefing: Agent-for-Agent für Bosch
+# Rebriefing: Agent-for-Agent für Bosch
 
 ### Kontext
 * **Bosch-interner Agent "Ask Bosch":** Ein Tool, mit dem Mitarbeiter eigene Agenten erstellen können.
