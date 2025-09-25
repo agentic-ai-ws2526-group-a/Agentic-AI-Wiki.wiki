@@ -1,29 +1,56 @@
-# Rebriefing
+---
 
-* Bosch hat einen eigenen Agenten "Ask Bosch" mit welchem die Mitarbeiter Agenten bauen können.
-* Dahinter ist ein Katalog hinterlegt mit Frameworks welche Bosch dafür verwendet.
+## Rebriefing: Agent-for-Agent für Bosch
 
-## Aufgabe
-* Unsere Aufgabe ist es einen Agent-for-Agent zu bauen, der folgendes macht:
-* Welche Agentic AIs sind bei Bosch durch unseren Agent schon vorhanden. Vergangene Vorschläge zu UseCases durch unseren Agenten sollen mit dem aktuellen UseCase verglichen werden ob diese sich ähneln. Damit man dieses wiederverwenden kann bevor ein neues erstellt wird. 
-* Falls es noch keinen passenden Agenten gibt, soll unser Agent einen neuen Vorschlag generieren mit den passenden Frameworks zu dem entsprechenden UseCase.
-* Unser Agent soll auf verschiedenen Zugriffberechtigungen (auf welche Frameworks kann der Fachbereich zugreifen) der Mitarbeiter achten
-* Zusätzlich sollen die vorgeschlagenen Frameworks 
-* Die von Bosch bisher verwendeten Frameworks sollen dem Agenten in einem RAG bereitgestellt werden, damit dieser es während der Konversation darauf zugreifen kann
-* Die Frameworks in dem RAG sollen durch Webscraping in interavallen angeglichen oder ergänzt werden, falls die Frameworks aktualisiert werden damit die Informationen in dem RAG aktuell bleiben
-* Das ganze soll in einem Nutzerfreundlichen UI dargestellt werden, welches anpassbar und skalierbar ist.
+### Kontext
+* **Bosch-interner Agent "Ask Bosch":** Ein Tool, mit dem Mitarbeiter eigene Agenten erstellen können.
+* **Framework-Katalog:** "Ask Bosch" nutzt einen internen Katalog mit vorgegebenen und freigegebenen Frameworks von Bosch.
 
+### Aufgabe
+Entwicklung eines **Agent-for-Agent**, der als übergeordneter Meta-Agent fungiert, um die Erstellung von KI-Agenten bei Bosch zu optimieren.
 
-## Zu verwendenden Frameworks:
-* Google ADK
-* Langchain
-* Ein drittes Framework ist verpflichtend aber frei wählbar
+---
 
-### Optional
-* CrewAI
-* n8n
+### Funktionsumfang
 
-# Fragen
-* Wie sieht das mit den Berechtigungen aus? Mit den Users auf bestimmten Daten? Gibt es irgendwelche Einschränkungen welche wir beachten müssen?
-* 
+* **Vergleich und Wiederverwendung:**
+    * Soll überprüfen, welche **Agentic AIs** (autonome KI-Agenten) bereits bei Bosch existieren.
+    * Vergleicht den aktuellen Use Case mit bereits vorgeschlagenen, um Ähnlichkeiten zu finden.
+    * **Ziel:** Vorhandene Lösungen wiederverwenden, um Redundanz zu vermeiden.
 
+* **Generierung neuer Vorschläge:**
+    * Wenn kein passender Agent existiert, generiert unser Agent einen neuen Vorschlag.
+    * Dieser Vorschlag enthält die passenden Frameworks aus dem internen Katalog für den jeweiligen Use Case.
+
+* **Berücksichtigung von Berechtigungen:**
+    * Der Agent muss auf die **Zugriffsrechte der Mitarbeiter** achten.
+    * Das bedeutet, er schlägt nur Frameworks vor, auf die der anfragende Mitarbeiter oder dessen Fachbereich Zugriff hat.
+
+* **Datenbasis:**
+    * Wir nutzen ein **Retrieval-Augmented Generation (RAG)**-System.
+    * Die Datenbasis zu den Frameworks wird durch **Webscraping in regelmäßigen Intervallen** aktualisiert. Dies sichert, dass die Informationen immer aktuell sind.
+
+* **Benutzeroberfläche (UI):**
+    * Eine **nutzerfreundliche, anpassbare und skalierbare** UI soll entwickelt werden.
+
+---
+
+### Zu verwendende Frameworks
+
+* **Pflicht:**
+    * Google ADK
+    * Langchain
+    * Ein drittes Framework (frei wählbar)
+
+* **Optional:**
+    * CrewAI
+    * n8n
+
+---
+
+### Offene Fragen
+
+* **Berechtigungen und Datenzugriff:**
+    * Wie sind die **Berechtigungen der Mitarbeiter** strukturiert?
+    * Gibt es spezielle **Schnittstellen (APIs)**, um diese Berechtigungsinformationen abzufragen?
+    * Müssen wir spezifische **Einschränkungen (Policies)** von Bosch beachten, zum Beispiel hinsichtlich des Datenschutzes?
