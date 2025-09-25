@@ -14,11 +14,12 @@
 * Das ganze soll in einem Nutzerfreundlichen UI dargestellt werden, welches anpassbar und skalierbar ist.
 
 
-##Zu verwendenden Frameworks:
+## Zu verwendenden Frameworks:
 * Google ADK
 * Langchain
 * Ein drittes Framework ist verpflichtend aber frei wählbar
-###Optional
+
+### Optional
 * CrewAI
 * n8n
 
