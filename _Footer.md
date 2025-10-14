@@ -42,7 +42,8 @@ Entwicklung eines **Agent-for-Agent**, der als übergeordneter Meta-Agent fungie
 
 * **Optional:**
     * CrewAI
-    * n8n
+    * n8n -> Immer relevanter, definitiv anschauen (wahrscheinlich zu "Pflicht" verschieben)
+    * OpenAI Agent Builder
 
 ---
 
