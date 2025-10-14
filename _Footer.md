@@ -41,7 +41,7 @@ Entwicklung eines **Agent-for-Agent**, der als übergeordneter Meta-Agent fungie
     * Ein drittes Framework (frei wählbar)
 
 * **Optional:**
-    * CrewAI
+    * CrewAI (mit Langchain ersetzen)
     * n8n -> Immer relevanter, definitiv anschauen (wahrscheinlich zu "Pflicht" verschieben)
     * OpenAI Agent Builder
 
