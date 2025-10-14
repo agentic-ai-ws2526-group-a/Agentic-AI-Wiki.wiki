@@ -1,4 +1,5 @@
 # Gliederung und Inhalt
+### Aufbau nach Design Science Research: https://www.econstor.eu/bitstream/10419/229136/1/iubh-dp-it2020-2.pdf
 * Verständnis der Aufgabe
 * Lastenheft
 * Erläuterung genutzter Frameworks
