@@ -39,6 +39,7 @@ Entwicklung eines **Agent-for-Agent**, der als übergeordneter Meta-Agent fungie
     * Google ADK
     * Langchain
     * Ein drittes Framework (frei wählbar)
+    * Tavily für Websuche/Webscraping
 
 * **Optional:**
     * CrewAI (mit Langchain ersetzen)
