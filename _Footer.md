@@ -53,3 +53,4 @@ Entwicklung eines **Agent-for-Agent**, der als übergeordneter Meta-Agent fungie
     * Wie sind die **Berechtigungen der Mitarbeiter** strukturiert?
     * Gibt es spezielle **Schnittstellen (APIs)**, um diese Berechtigungsinformationen abzufragen?
     * Müssen wir spezifische **Einschränkungen (Policies)** von Bosch beachten, zum Beispiel hinsichtlich des Datenschutzes?
+    * Was für Daten bekommen wir von Bosch? Daten zu den Frameworks oder Daten zu den vorhandenen Agenten bei Bosch?
