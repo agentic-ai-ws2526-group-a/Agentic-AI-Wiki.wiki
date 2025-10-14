@@ -1,3 +1,13 @@
+# Gliederung und Inhalt:
+* Verständnis der Aufgabe
+* Lastenheft
+* Erläuterung genutzter Frameworks
+* Begründung warum diese Frameworks verwendet werden
+* Erläuterung und Visualisierung der Logik
+* Entwicklungsdokumentation
+* Evaluation mit konkreten Testmethoden
+* Schlussfolgerung
+
 # Rebriefing: Agent-for-Agent für Bosch
 
 ### Kontext
