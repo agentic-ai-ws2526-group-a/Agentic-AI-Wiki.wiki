@@ -54,4 +54,4 @@ Entwicklung eines **Agent-for-Agent**, der als übergeordneter Meta-Agent fungie
     * Gibt es spezielle **Schnittstellen (APIs)**, um diese Berechtigungsinformationen abzufragen?
     * Müssen wir spezifische **Einschränkungen (Policies)** von Bosch beachten, zum Beispiel hinsichtlich des Datenschutzes?
     * Was für Daten bekommen wir von Bosch? Daten zu den Frameworks oder Daten zu den vorhandenen Agenten bei Bosch?
-    * Muss der Bosch-Agent erkennen, ob die Frameworks von den vorhandenen Agenten veraltet sind (und eventuell Vorschläge zum Erneuern geben)?
+    * Muss der Bosch-Agent erkennen, ob die Frameworks von den vorhandenen Agenten veraltet sind (und eventuell Vorschläge zum Erneuern geben)? => Promptingschritt, Finetuning
