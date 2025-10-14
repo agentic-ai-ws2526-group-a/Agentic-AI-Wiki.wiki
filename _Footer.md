@@ -1,4 +1,4 @@
-# Gliederung und Inhalt:
+# Gliederung und Inhalt
 * Verständnis der Aufgabe
 * Lastenheft
 * Erläuterung genutzter Frameworks
