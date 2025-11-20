@@ -69,3 +69,4 @@ Entwicklung eines **Agent-for-Agent**, der als übergeordneter Meta-Agent fungie
     * Muss der Bosch-Agent erkennen, ob die Frameworks von den vorhandenen Agenten veraltet sind (und eventuell Vorschläge zum Erneuern geben)? => Promptingschritt, Finetuning
     * Wie verläuft die Übergabe unseres Projektes an Bosch? Müssen wir was deployen, oder einfach den Source Code schicken?
     * Bekommen wir OpenAI API Keys von Bosch?
+*   * Wie sollte das UI für den Agenten aussehen? Gibt es von BOSCH spezielle Anforderungen wie die Eingabe aussehen sollte?
