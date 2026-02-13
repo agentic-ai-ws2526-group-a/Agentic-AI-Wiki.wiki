@@ -54,19 +54,7 @@ Entwicklung eines **Agent-for-Agent**, der als übergeordneter Meta-Agent fungie
 
 * **Optional:**
     * CrewAI (mit Langchain ersetzen)
-    * n8n -> Immer relevanter, definitiv anschauen (wahrscheinlich zu "Pflicht" verschieben)
+    * n8n -> Unsere dritte Wahl
     * OpenAI Agent Builder
 
----
 
-### Offene Fragen
-
-* **Berechtigungen und Datenzugriff:**
-    * Wie sind die **Berechtigungen der Mitarbeiter** strukturiert?
-    * Gibt es spezielle **Schnittstellen (APIs)**, um diese Berechtigungsinformationen abzufragen?
-    * Müssen wir spezifische **Einschränkungen (Policies)** von Bosch beachten, zum Beispiel hinsichtlich des Datenschutzes?
-    * Was für Daten bekommen wir von Bosch? Daten zu den Frameworks oder Daten zu den vorhandenen Agenten bei Bosch?
-    * Muss der Bosch-Agent erkennen, ob die Frameworks von den vorhandenen Agenten veraltet sind (und eventuell Vorschläge zum Erneuern geben)? => Promptingschritt, Finetuning
-    * Wie verläuft die Übergabe unseres Projektes an Bosch? Müssen wir was deployen, oder einfach den Source Code schicken?
-    * Bekommen wir OpenAI API Keys von Bosch?
-*   * Wie sollte das UI für den Agenten aussehen? Gibt es von BOSCH spezielle Anforderungen wie die Eingabe aussehen sollte?
